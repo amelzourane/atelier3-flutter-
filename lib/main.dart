@@ -23,21 +23,21 @@ class MainApp extends StatelessWidget {
             children: [
               SizedBox(height:20),
               Text(
-                'Bienvenue dans cet atelier!',
+                'Bienvenue sur flutter!',
                 style:TextStyle(
-                  fontSize:24,
+                  fontSize:28,
                   fontWeight: FontWeight.bold,
-                  color:Colors.blueAccent,
+                  color:Colors.purpleAccent,
                 ), 
               ),
               SizedBox(height:20),
               Image.network(
-                'https://picsum.photos/200',
-                width: 200,                
+                'https://picsum.photos/300',
+                width: 300,                
               ),
               SizedBox(height:20),
               Text(
-               'Découvrez comment construire une interface simple et élégante.',
+               'Découvrez comment ajouter des text et des images',
                textAlign: TextAlign.center,
                style: TextStyle(fontSize: 16), 
               ), 
