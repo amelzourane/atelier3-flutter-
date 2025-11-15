@@ -40,7 +40,22 @@ class MainApp extends StatelessWidget {
                'Découvrez comment ajouter des text et des images',
                textAlign: TextAlign.center,
                style: TextStyle(fontSize: 16), 
-              ), 
+              ),
+            SizedBox(height:30),
+                  Row(
+                    mainAxisAlignment: MainAxisAlignment.spaceEvenly,
+                    children: [
+                      ElevatedButton(onPressed: (){
+                        print("Tu as cliqué sur Commencer.");
+                      },child:Text('Commencer')),
+                      OutlinedButton(
+                        onPressed:(){
+                          print("Tu as cliqué sur En savoir plus.");
+                          }, 
+                          child:Text('En savoir plus'),
+                      ),
+                    ],
+                  )
             ],
           ),
         
